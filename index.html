@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creative Hub | Calligraphy & Tech</title>
+    <style>
+        :root {
+            --bg-color: #fdfcfb;
+            --accent-color: #2d3436;
+            --section-title: #636e72;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--accent-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 15px;
+            margin: 0;
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-pic {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            border: 2px solid var(--accent-color);
+            object-fit: cover;
+        }
+
+        h1 { font-size: 1.5rem; margin: 10px 0 5px; }
+        .bio { font-size: 0.9rem; color: var(--section-title); margin-bottom: 20px; }
+
+        .container { width: 100%; max-width: 450px; }
+
+        /* Section Styling */
+        .section-header {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--section-title);
+            margin: 25px 0 12px 5px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-header::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #dfe6e9;
+            margin-left: 10px;
+        }
+
+        .link-card {
+            background: var(--card-bg);
+            border: 1px solid #edf2f7;
+            padding: 16px;
+            margin-bottom: 12px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--accent-color);
+            border-radius: 12px;
+            font-weight: 500;
+            display: block;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow);
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-color);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+        }
+
+        .disclosure {
+            margin-top: 50px;
+            font-size: 0.7rem;
+            color: #b2bec3;
+            text-align: center;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-header">
+        <img src="your-photo.jpg" alt="Calligraphy Artist" class="profile-pic">
+        <h1>Handcrafted Devanagari</h1>
+        <p class="bio">Calligrapher | Software Developer | Content Creator</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="section-header">Follow My Journey</div>
+        <a href="https://www.youtube.com/@MilitaArtStudio" class="link-card">📺 YouTube: Tutorials & Shorts</a>
+        <a href="https://in.pinterest.com/militachindarkar/" class="link-card">📌 Pinterest: Art Gallery & Pins</a>
+        <a href="https://www.instagram.com/colour.trails/" class="link-card">📸 Instagram: Daily Practice & Reels</a>
+
+        <div class="section-header">Art Supplies & Tools</div>
+        <a href="https://amzn.to/4vFwxP7" class="link-card">🖋️ Artistery Devanagari Pen Set</a>
+        <a href="https://amzn.to/3QUAwXR" class="link-card">📄 Brustro Artist Paper (160 GSM)</a>
+        
+        <div class="section-header">Travel & Lifestyle</div>
+        <a href="YOUR_KODAIKANAL_REEL_LINK" class="link-card">🌲 Kodaikanal Trip Highlights</a>
+
+    </div>
+
+    <div class="disclosure">
+        *Member of the Amazon Associates Program. <br>
+        Purchases via links may result in a small commission for me at no extra cost to you.
+    </div>
+
+</body>
+</html>
